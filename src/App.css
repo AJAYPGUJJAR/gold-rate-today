@@ -174,6 +174,11 @@ p {
     overflow: hidden;
 }
 
+.rate-card>* {
+    position: relative;
+    z-index: 1;
+}
+
 .rate-card:after {
     content: '';
     position: absolute;
@@ -183,6 +188,7 @@ p {
     right: -35px;
     bottom: -52px;
     background: #f6eee1;
+    z-index: 0;
 }
 
 .rate-card.sun {
