@@ -58,3 +58,4 @@ export default function App() {
     <footer><span>Prices in Indian Rupees</span><span>Updated {lastUpdated} · Source: {data.source}</span></footer>
   </main>
 }
+
