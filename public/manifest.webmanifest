@@ -1,0 +1,22 @@
+{
+  "id": ".",
+  "name": "Daymark — Gold & Home Bills",
+  "short_name": "Gold & Bills",
+  "description": "Gold rates and thoughtful household water and electricity tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f5f2",
+  "theme_color": "#173e3d",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "daymark-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
